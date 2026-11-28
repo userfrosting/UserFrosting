@@ -1,6 +1,7 @@
 services:
   mariadb-test:
     image: mariadb:11.8
+    restart: unless-stopped
     environment:
       MARIADB_DATABASE: ${DOCKER_DB_TEST_NAME:-userfrosting_test}
       MARIADB_ROOT_PASSWORD: ${DOCKER_DB_TEST_ROOT_PASSWORD:-testsecret}

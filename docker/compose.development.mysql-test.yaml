@@ -1,5 +1,6 @@
 services:
   mysql-test:
+    restart: unless-stopped
     build:
       context: ./mysql
     environment:

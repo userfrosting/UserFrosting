@@ -1,5 +1,6 @@
 services:
   pgsql-test:
+    restart: unless-stopped
     image: postgres:17
     environment:
       POSTGRES_DB: ${DOCKER_DB_TEST_NAME:-userfrosting_test}

@@ -10,8 +10,8 @@ services:
       MYSQL_USER: ${DOCKER_DB_USER:-docker}
       MYSQL_PASSWORD: ${DOCKER_DB_PASSWORD:-secret}
     ports:
-      - "127.0.0.1:${DOCKER_MYSQL_PORT:-8503}:3306"
-      - "[::1]:${DOCKER_MYSQL_PORT:-8503}:3306"
+      - "127.0.0.1:${DOCKER_MYSQL_PORT:-13306}:3306"
+      - "[::1]:${DOCKER_MYSQL_PORT:-13306}:3306"
     volumes:
       - mysql-db:/var/lib/mysql
     healthcheck:
