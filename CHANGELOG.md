@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Fixed
 - Align development database volume names with the monorepo Compose configuration.
+- [Docker] Ensure Composer cache directory is created and owned by the `www-data` user.
 
 ## [6.1.0-beta.1](https://github.com/userfrosting/UserFrosting/compare/6.0.3...6.1.0-beta.1) - 2026-11-22
 ### Changed

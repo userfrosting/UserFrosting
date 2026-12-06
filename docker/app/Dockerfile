@@ -59,6 +59,8 @@ WORKDIR /app
 RUN groupmod --non-unique --gid "${APP_GID}" www-data \
     && usermod --non-unique --uid "${APP_UID}" --gid "${APP_GID}" www-data \
     && mkdir -p /app/node_modules \
-    && chown www-data:www-data /app/node_modules
+    && chown www-data:www-data /app/node_modules \
+    && mkdir -p /var/www/.composer \
+    && chown -R www-data:www-data /var/www/.composer
 
 USER www-data
