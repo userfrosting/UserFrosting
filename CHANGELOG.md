@@ -29,6 +29,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Split Compose services into separate, mode-specific files under `docker/`.
 - Add production specific Compose configuration, with production providing built assets, Memcached, private MySQL, and separate production app settings.
 
+## [6.0.4](https://github.com/userfrosting/UserFrosting/compare/6.0.3...6.0.4) - 2026-12-03
+- Bump dependencies.
+
 ## [6.0.3](https://github.com/userfrosting/UserFrosting/compare/6.0.2...6.0.3) - 2026-09-28
 - No changes.
 
