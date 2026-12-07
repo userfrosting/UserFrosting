@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Changed
+- Set a default public URL for local Docker Compose and document production configuration.
+
 ### Fixed
 - Align development database volume names with the monorepo Compose configuration.
 - [Docker] Ensure Composer cache directory is created and owned by the `www-data` user.

@@ -47,6 +47,7 @@ services:
       DB_TEST_PASSWORD: ${DOCKER_DB_TEST_PASSWORD:-testsecret}
       CACHE_DRIVER: ${DOCKER_CACHE_DRIVER:-file}
       VITE_PORT: ${DOCKER_VITE_PORT:-5173}
+      URI_PUBLIC: ${URI_PUBLIC:-http://localhost:${DOCKER_HTTP_PORT:-8080}}
       MEMCACHED_HOST: memcached
       REDIS_HOST: redis
     volumes:
