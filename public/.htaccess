@@ -4,6 +4,11 @@
 # Tell PHP that we are using Apache
 SetEnv SERVER_TYPE Apache
 
+<IfModule mod_headers.c>
+    Header always append Content-Security-Policy "frame-ancestors 'self'"
+    Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
 <IfModule mod_rewrite.c>
 
     # Tell PHP that the mod_rewrite module is ENABLED.
