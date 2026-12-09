@@ -267,7 +267,7 @@ DOCKER_CACHE_DRIVER=redis
 
 Both cache services may be started for debugging without selecting either as the cache driver. If available, PHPUnit will use them. These tests write to and flush Memcached and Redis, which may affect existing cache data.
 
-The app connects to `memcached` or `redis` over the backend network automatically. Redis also publishes port `6379` on the host; Memcached has no host port. Cache data is not intended as durable storage and may be lost when the container stops. The testing configuration uses the array cache regardless of the application cache driver.
+The app connects to `memcached` or `redis` over the backend network automatically. Redis also publishes port `6379` on the host's loopback interfaces by default; set `DOCKER_REDIS_PORT` in `.env` to change the host port. Memcached has no host port. Cache data is not intended as durable storage and may be lost when the container stops. The testing configuration uses the array cache regardless of the application cache driver.
 
 ### Reset the database and containers
 
