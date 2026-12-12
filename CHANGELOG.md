@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 - Set a default public URL for local Docker Compose and document production configuration.
+- [Docker] Expose the development Redis port and make it configurable with the `DOCKER_REDIS_PORT` environment variable.
 
 ### Fixed
 - Align development database volume names with the monorepo Compose configuration.
@@ -19,6 +20,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [6.1.0-beta.1](https://github.com/userfrosting/UserFrosting/compare/6.0.3...6.1.0-beta.1) - 2026-11-22
 ### Changed
+- The minimum supported PHP version is now 8.3; PHP 8.1 and 8.2 are no longer supported.
 - Converted locale message files from PHP arrays to YAML.
 
 ### Docker Changes & Fixes
@@ -27,7 +29,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Added optional provider-backed database testing profiles for development (PHPUnit testing).
 - Added `COMPOSE_PROJECT_NAME` env variable for Docker Compose project naming
 - Default to PHP 8.5; Added `DOCKER_PHP_VERSION` env variable to select the PHP version for Docker images (default: 8.5)
-- Fix the Vite development entrypoint to enabled HMR in develop mode
+- Fix the Vite development entrypoint to enable HMR in development mode.
 - Improved security by running services with host-ID-mapped users. Run PHP as host-ID-mapped `www-data`, nginx with the unprivileged image, and Vite as host-ID-mapped `node`; configure host UID/GID mapping to preserve writable volumes
 - Share a Docker-managed `node-modules` volume between the app and Vue containers; have Bakery install dependencies and wait for them before starting Vite
 - Split Compose services into separate, mode-specific files under `docker/`.
