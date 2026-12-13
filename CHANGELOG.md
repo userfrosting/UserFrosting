@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [6.1.0-rc.1](https://github.com/userfrosting/UserFrosting/compare/6.1.0-beta.1...6.1.0-rc.1) - 2026-12-13
+
 ### Changed
 - Set a default public URL for local Docker Compose and document production configuration.
 - [Docker] Expose the development Redis port and make it configurable with the `DOCKER_REDIS_PORT` environment variable.
