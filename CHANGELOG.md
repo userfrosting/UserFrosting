@@ -35,6 +35,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Split Compose services into separate, mode-specific files under `docker/`.
 - Add production specific Compose configuration, with production providing built assets, Memcached, private MySQL, and separate production app settings.
 
+## [6.0.6](https://github.com/userfrosting/UserFrosting/compare/6.0.5...6.0.6) - 2026-12-13
+
+### Security
+- Temporarily ignore the Carbon advisories `PKSA-4m8w-st5d-6d84`, `PKSA-f7y1-63y2-26n7`, and `PKSA-csyb-yc4p-mnbs` in Composer while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded.
+
 ## [6.0.5](https://github.com/userfrosting/UserFrosting/compare/6.0.4...6.0.5) - 2026-12-06
 - No changes.
 
