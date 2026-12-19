@@ -32,9 +32,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libzip-dev \
     libpq-dev \
     zlib1g-dev \
+    unzip \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install -j"$(nproc)" gd \
-    && docker-php-ext-install -j"$(nproc)" pdo_mysql pdo_pgsql zip \
+    && docker-php-ext-install -j"$(nproc)" gd zip \
+    && docker-php-ext-install -j"$(nproc)" pdo_mysql pdo_pgsql \
     && pecl install memcached-3.4.0 \
     && pecl install redis \
     && docker-php-ext-enable memcached redis \
