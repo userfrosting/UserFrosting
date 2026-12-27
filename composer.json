@@ -57,7 +57,9 @@
                 "ignore-id": {
                     "PKSA-4m8w-st5d-6d84": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded.",
                     "PKSA-f7y1-63y2-26n7": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded.",
-                    "PKSA-csyb-yc4p-mnbs": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded."
+                    "PKSA-csyb-yc4p-mnbs": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded.",
+                    "PKSA-b3p7-s4gx-q5h5": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded.",
+                    "PKSA-nd2j-dhbc-377c": "Temporarily ignored while UserFrosting remains on Illuminate 10; revisit when Illuminate can be upgraded."
                 }
             }
         }
