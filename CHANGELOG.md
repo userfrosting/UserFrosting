@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 > This file contains the changelog of the Skeleton itself. You should replace it with your own Changelog!
 
 ## [Unreleased]
+
+## [6.1.1](https://github.com/userfrosting/UserFrosting/compare/6.1.0...6.1.1) - 2026-12-27
 - Composer: Ignore new Carbon Security Advisories
 
 ## [6.1.0](https://github.com/userfrosting/UserFrosting/compare/6.0.6...6.1.0) - 2026-12-19
